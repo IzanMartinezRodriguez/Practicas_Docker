@@ -11,11 +11,13 @@ services:
     volumes:
       - ./data/postgres:/var/lib/postgresql/data
 
+   
+
   pgadmin:
     image: elestio/pgadmin:9
     environment:
-        PGADMIN_DEFAULT_EMAIL: user@user.com
-        PGADMIN_DEFAULT_PASSWORD: 1234
+        PGADMIN_DEFAULT_EMAIL: user@user.es
+        PGADMIN_DEFAULT_PASSWORD: "1234"
         PGADMIN_LISTEN_PORT: 8080
     ports:
-      - "8080:80"
+      - "8080:8080"
